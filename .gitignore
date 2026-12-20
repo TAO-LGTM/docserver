@@ -1,0 +1,10 @@
+server
+client
+*.o
+doc.db
+uploads/
+*.log
+alice.txt
+bob.bin
+blob.bin
+got_blob.bin
